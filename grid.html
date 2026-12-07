@@ -4,8 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+    .container {  
+     display: grid;    
+     /* grid-template-columns: 200px 200px 200px; */
+      grid-template-columns: repeat(3, 1fr); 
+     /*grid-template-rows: 100px 100px 100px; */  
+     /*grid-template-rows: repeat(3, 1fr); */ 
+     gap: 10px;
+     padding: 10px; 
+     } 
+     .item {    
+        background: rgb(5, 233, 43);    
+        padding: 30px;    
+        text-align: center;
+        border: 1px solid rgb(0, 0, 0); 
+        } 
+        </style> 
 </head>  
 <body>
-    
+    <div class="container">   
+        <div class="item">Item 1</div>    
+        <div class="item">Item 2</div>    
+        <div class="item">Item 3</div>    
+        <div class="item">Item 4</div>    
+        <div class="item">Item 5</div>    
+        <div class="item">Item 6</div> 
+    </div> 
 </body>
 </html>
