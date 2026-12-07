@@ -1,4 +1,4 @@
- let name = "Arun"; // String
+let name = "Arun"; // String
 let age = 20; // Number
 let isStudent = true; // Boolean
 let marks = null; // Null
